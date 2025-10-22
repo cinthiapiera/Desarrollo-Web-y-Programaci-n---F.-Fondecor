@@ -1,0 +1,20 @@
+[
+  {
+    "id": 101,
+    "name": "Usuario Demo",
+    "bio": "Soy un usuario de prueba en la red social.",
+    "avatar": ""
+  },
+  {
+    "id": 102,
+    "name": "María López",
+    "bio": "Apasionada de la programación y el café.",
+    "avatar": ""
+  },
+  {
+    "id": 103,
+    "name": "Carlos Pérez",
+    "bio": "Aprendiendo JavaScript paso a paso.",
+    "avatar": ""
+  }
+]
